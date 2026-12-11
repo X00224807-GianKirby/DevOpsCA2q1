@@ -1,0 +1,571 @@
+    1  git branch
+    2  git commit -m  "Git merged CR101"
+    3  git push -u origin main
+    4  git merge CR102
+    5  git commit -m  "Git merged CR102"
+    6  git push -u origin main
+    7  git merge CR101
+    8  git push -u origin main
+    9  la
+   10  cd devops 
+   11  la
+   12  cd devops
+   13  la
+   14  mkdir week4
+   15  la
+   16  cd week4
+   17  git clone https://github.com/X00224807-GianKirby/devopsProj-.git
+   18  git init
+   19  la
+   20  cd ..
+   21  la
+   22  cd week4
+   23  la
+   24  git status
+   25  nano count1.sh
+   26  nano count2.sh
+   27  nano count3.sh
+   28  nano count4.sh
+   29  mongosh "mongodb+srv://cluster0.myxkd9c.mongodb.net/" --apiVersion 1 --username x00224807_db_user
+   30  ls
+   31  la
+   32  ifconfig -a
+   33  mongosh "mongodb+srv://cluster0.myxkd9c.mongodb.net/" --apiVersion 1 --username x00224807_db_user
+   34  curl icanhazip.com
+   35  vi lab4.txt
+   36  la
+   37  cd devops 
+   38  ls -la ~/.ssh
+   39  cat ~/.ssh/id_ed25519.pub 
+   40  ls -la ~/.ssh 
+   41  cat ~/.ssh/gcloud2.pub
+   42  ssh-keygen -t ed25519 -C "github-cloudshell" -f ~/.ssh/github_key
+   43  cat ~/.ssh/github_key.pub
+   44  ssh -i ~/.ssh/github_key -o IdentitiesOnly=yes -T git@github.com
+   45  git remote -v
+   46  la
+   47  cd week4
+   48  git remote -v
+   49  cd..
+   50  cd ..
+   51  la
+   52  cd devops
+   53  cd week3
+   54  git remote -v
+   55  git remote set-url origin git@github.com:X00224807-GianKirby/devopsWeek1.git
+   56  git remote -v
+   57  git config user.name
+   58  git config user.email
+   59  ssh-keygen -lf ~/.ssh/github_key.pub
+   60  nano Test-text.txt
+   61  git add test-text.txt
+   62  git add Test-text.txt
+   63  git commit -m "Test text"
+   64  GIT_SSH_COMMAND="ssh -i ~/.ssh/github_key -o IdentitiesOnly=yes" git push -u origin HEAD
+   65  git log -1 --oneline
+   66  git rm Test-text.txt
+   67  git commit -m "Remove test file"
+   68  GIT_SSH_COMMAND="ssh -i ~/.ssh/github_key -o IdentitiesOnly=yes" git push
+   69  git log -1 --oneline
+   70  git reset --hard HEAD~1
+   71  GIT_SSH_COMMAND="ssh -i ~/.ssh/github_key -o IdentitiesOnly=yes" git push --force-with-lease
+   72  git log -5 --oneline
+   73  c82e34a (origin/CR102, CR102) The cr102 commit
+   74  git show --stat a50799d
+   75  git reset --hard HEAD~1
+   76  GIT_SSH_COMMAND="ssh -i ~/.ssh/github_key -o IdentitiesOnly=yes" git push --force-with-lease origin main
+   77  git log -5 --oneline
+   78  la
+   79  cd devops
+   80  la
+   81  cd week3
+   82  git remote -v
+   83  git@github.com:X00224807-GianKirby/devopsWeek1.git
+   84  git status
+   85  git log origin/main..HEAD --oneline
+   86  GIT_SSH_COMMAND="ssh -i ~/.ssh/jeanne224807 -o IdentitiesOnly=yes" git push -u origin HEAD
+   87  git config user.name "Jeannepierr224807"
+   88  git config user.email "jeannepier7@gmail.com"
+   89  nano test_text.txt
+   90  git add test_text.txt
+   91  git commit -m "Test push for week3"
+   92  GIT_SSH_COMMAND="ssh -i ~/.ssh/jeanne224807 -o IdentitiesOnly=yes" git push -u origin HEAD
+   93  cd ..
+   94  la
+   95  cd week4
+   96  la
+   97  nano count5.sh
+   98  nano count6.sh
+   99  nano count7.sh
+  100  nano count8.sh
+  101  nano count9.sh
+  102  nano count10.sh
+  103  la
+  104  rm count*.shY
+  105  la
+  106  rm count8.shY
+  107  git rm count8.shY
+  108  la
+  109  bash count1.sh
+  110  nano count1.sh
+  111  cat count1.sh
+  112  git add *
+  113  git commit -m "First week4 commit"
+  114  git add *
+  115  git add count1.sh
+  116  git add count2.sh
+  117  git add count3.sh
+  118  git add count4.sh
+  119  git add count5.sh
+  120  git add count6.sh
+  121  git add count7.sh
+  122  git add count8.sh
+  123  git add count9.sh
+  124  git add count10.sh
+  125  git add devopsProj-/
+  126  git commit -m "Now it should commit"
+  127  git push
+  128  git remote add origin git@github.com:X00224807-GianKirby/devopsProj.git
+  129  git remote -v
+  130  GIT_SSH_COMMAND="ssh -i ~/.ssh/jeanne224807 -o IdentitiesOnly=yes" git push -u origin HEAD
+  131  ls -la ~/.ssh
+  132  la
+  133  cd devops
+  134  echo "X00224807" >> test.txt
+  135  la
+  136  git add test.txt
+  137  rm test.txt
+  138  la
+  139  cd ..
+  140  mkdir test_gian
+  141  la
+  142  cd test_gian
+  143  git init
+  144  git remote git@github.com:pearse1104/X00224807.git
+  145  nano test.sh
+  146  la
+  147  git init
+  148  git branch -m main
+  149  git status
+  150  git add test.sh
+  151  git commit -m "Test"
+  152  git remote add origin git@github.com:pearse1104/X00224807.git
+  153  git push -u
+  154  git push -u origin main
+  155  cd ..
+  156  la
+  157  cd devops
+  158  cd week4
+  159  la
+  160  bash count1.sh
+  161  nano count1.sh
+  162  bash count1.sh
+  163  nano count1.sh
+  164  bash count1.sh
+  165  cd ..
+  166  la
+  167  ls
+  168  echo "ONE(1)" >> Lab5.txt
+  169  git add Lab5.txt
+  170  git init
+  171  git add Lab5.txt
+  172  git commit -m "Lab 5 innit bruv"
+  173  echo "(1)ONE" >> Lab5.txt
+  174  git add Lab5.txt
+  175  la
+  176  git push
+  177  git push devopsProj
+  178  git push *
+  179  git push Lab5.txt
+  180  git push 
+  181  la
+  182  rm v1
+  183  rm -rf v1
+  184  la
+  185  rm lab5.txt
+  186  rm Lab5.txt
+  187  la
+  188  cd week4
+  189  la
+  190  cd ..
+  191  mkdir week5
+  192  cd week5
+  193  echo "Tesco" >> Lab5.txt
+  194  git add Lab5.txt
+  195  echo "ONE(1)" >> Lab5.txt
+  196  git add Lab5.txt
+  197  git commit -m "Tesco Club card"
+  198  git push
+  199  git push https://github.com/X00224807-GianKirby/devopsProj-
+  200  git push https://github.com/X00224807-GianKirby/devopsProj
+  201  git push -u origin main https://github.com/X00224807-GianKirby/devopsProj-
+  202  git push -u origin main https://github.com/X00224807-GianKirby/devopsProj
+  203  git remote add origin git@github.com:X00224807-GianKirby/devopsProj-.git
+  204  git push
+  205  git psh -u origin git@github.com:X00224807-GianKirby/devopsProj-.git
+  206  git push -u origin git@github.com:X00224807-GianKirby/devopsProj-.git
+  207  la
+  208  git status
+  209  git add *
+  210  git status
+  211  git commit -m "Bejaysus"
+  212  la
+  213  git add week5
+  214  cd ..
+  215  la
+  216  git add week5
+  217  cd week5
+  218  la
+  219  git status
+  220  la
+  221  git branch
+  222  git clone -b master git@github.com:X00224807-GianKirby/devopsProj-.git
+  223  git branch
+  224  git checkout main
+  225  git branch main
+  226  git checkout main
+  227  git branch
+  228  git clone -b main git@github.com:X00224807-GianKirby/devopsProj-.git
+  229  git branch ONE-V1
+  230  git status
+  231  git branch
+  232  git branch ONE-V2
+  233  git branch
+  234  git checkout ONE-V1
+  235  git checkout main
+  236  la
+  237  git branch ONE-V1
+  238  echo "ONE(1)" >> ONE-V1
+  239  ls
+  240  rm ONE-V1
+  241  echo "ONE(1)" >> Lab5.txt
+  242  git branch ONE-V2
+  243  git checkout ONE-V2
+  244  rm ONE-V1
+  245  git branch ONE-V1
+  246  git add Lab5.txt
+  247  git commit -m "ONE(1)"
+  248  git push 
+  249  git push --set-upstream origin ONE-V2
+  250  git checkout ONE-V2
+  251  echo "(1)ONE" >> Lab5.txt
+  252  git push --set-upstream origin main
+  253  git checkout ONE-V1
+  254  git push --set-upstream origin ONE-V1
+  255  git status
+  256  git branch
+  257  git checkout ONE-V1
+  258  git commit -m "ONE(1)"
+  259  la
+  260  cd ..
+  261  la
+  262  rm -rf week5
+  263  la
+  264  mkdir week5
+  265  cd week5
+  266  mkdir v1
+  267  cd v1
+  268  cd ..
+  269  echo "ONE(1)" >> Lab5.txt
+  270  git add Lab5.txt
+  271  git commit -m "First commit"
+  272  git push
+  273  git branch
+  274  git branch -d ONE-V1
+  275  git branch -d ONE-V2
+  276  git checkout main
+  277  git branch -d ONE-V2
+  278  la
+  279  git add Lab5.txt
+  280  git commit -m "First First commit"
+  281  git push
+  282  vi Lab5.txt
+  283  git add Lab5.txt
+  284  git commit -m "Second commit"
+  285  git push
+  286  git branch
+  287  cd v1
+  288  git branch ONE-V1
+  289  cd ..
+  290  la
+  291  mkdir v2
+  292  cd v1
+  293  git clone -b main 
+  294  git clone main
+  295  git clone -b main
+  296  git clone -b main https://github.com/X00224807-GianKirby/devopsProj-
+  297  cd ..
+  298  cd v2
+  299  git status
+  300  git branch
+  301  git branch ONE-V2
+  302  git checkout ONE-V2
+  303  git clone -b main https://github.com/X00224807-GianKirby/devopsProj-
+  304  cd ..
+  305  cd v1
+  306  vi Lab5.txt
+  307  la
+  308  cd ..
+  309  la
+  310  git branch
+  311  cat echo Lab5.txt
+  312  git checkout ONE-V1
+  313  vi Lab5.txt
+  314  git add Lab5.txt
+  315  git commit -m Lab5.txt
+  316  git push
+  317  git push --set-upstream origin ONE-V1
+  318  git checkout ONE-V2
+  319  vi Lab5.txt
+  320  git add Lab5.txt
+  321  git commit -m "second commit" Lab5.txt
+  322  git push --set-upstream origin ONE-V2
+  323  git push --set-upstream origin main
+  324  git checkout ONE-V2
+  325  git push --set-upstream origin main
+  326  mkdir mergeTest
+  327  cd mergeTest
+  328  git clone -b main https://github.com/X00224807-GianKirby/devopsProj-
+  329  git merge
+  330  git branch
+  331  git checkout main
+  332  git merge ONE-V1
+  333  git merge ONE-V2
+  334  nano count1.sh
+  335  nano Lab5.txt
+  336  la
+  337  cd ..
+  338  la
+  339  cd week5
+  340  cd mergeTest
+  341  cd devopsProj-
+  342  ls
+  343  mongosh "mongodb+srv://cluster0.myxkd9c.mongodb.net/" --apiVersion 1 --username x00224807_db_user
+  344  la
+  345  ls 
+  346  ls -la
+  347  icanhasIP.com
+  348  curl icanhazip.com
+  349  mongosh "mongodb+srv://cluster0.myxkd9c.mongodb.net/" --apiVersion 1 --username x00224807_db_user
+  350  git config --global user.name "Gian Kirby Dimarucut"
+  351  git config --global user.email  "X00224807@mytudublin.ie"
+  352  git clone https://github.com/pearse1104/X00224807
+  353  git clone git@github.com:pearse1104/X00224807.git
+  354  cd
+  355  la
+  356  la -ls
+  357  la
+  358  mkdir CA1
+  359  cd CA1
+  360  cd ..
+  361  rm CA1
+  362  rm fr CA1
+  363  help
+  364  /help
+  365  help
+  366  la
+  367  cd X00224807
+  368  la
+  369  git clone git@github.com:pearse1104/X00224807.git
+  370  cd ..
+  371  la
+  372  git clone git@github.com:pearse1104/CA1-SOFTWARE.git
+  373  la
+  374  cd CA1-SOFTWARE
+  375  LA
+  376  la
+  377  bash user-setup.sh
+  378  la
+  379  nano user.txt
+  380  git branch
+  381  git remote add origin main https://github.com/X00224807-GianKirby/devopsCA1sw.git
+  382  git remote add origin https://github.com/X00224807-GianKirby/devopsCA1sw.git
+  383  git remote set-URL origin https://github.com/X00224807-GianKirby/devopsCA1sw.git
+  384  git remote set-url origin https://github.com/X00224807-GianKirby/devopsCA1sw.git
+  385  la
+  386  git add user-setup.sh
+  387  git add user.txt
+  388  git commit -u "Sending this to devopsCA1sw"
+  389  git push
+  390  git add user.txt
+  391  git push
+  392  la
+  393  git commit -m "Commit 1"
+  394  git add user.txt
+  395  git push
+  396  git commit -m "Commit 2"
+  397  gh issue create
+  398  gh api gian
+  399  gh auth login
+  400  git remote set-url origin git@github.com:pearse1104/X00224807.git
+  401  git add user-setup.sh
+  402  git push user-setup.sh
+  403  la
+  404  git remote set-url origin https://github.com/X00224807-GianKirby/devopsCA1sw.git
+  405  git remote set-url origin git@github.com:pearse1104/X00224807.git
+  406  git push user.txt
+  407  git add push user.txt
+  408  git add user.txt
+  409  git push user.txt
+  410  la
+  411  docker run --name redis-tutorial -p 6379:6379 -d redis:latest
+  412  gh repo create Devops_Lab9  --public 
+  413  gh repo create Lab9 --public
+  414  gh auth login
+  415  gh auth login
+  416  cls
+  417  gh repo create Devops_Lab9  --public 
+  418  gh clone https://github.com/X00224807-GianKirby/Devops_Lab9
+  419  gh add origin https://github.com/X00224807-GianKirby/Devops_Lab9
+  420  gh gist clone https://github.com/X00224807-GianKirby/Devops_Lab9
+  421  gh create label --title EPIC
+  422  gh label create --title EPIC --color Orange
+  423  gh label create EPIC --color Orange
+  424  gh label create EPIC --color ORANGE
+  425  gh label create EPIC
+  426  git add origin https://github.com/X00224807-GianKirby/Devops_Lab9
+  427  gh repo create Lab9 --public
+  428  gh label create EPIC --color GREEN
+  429  git set-url origin  https://github.com/X00224807-GianKirby/Lab9.git
+  430  git remote add url origin  https://github.com/X00224807-GianKirby/Lab9.git
+  431  git init
+  432  git clone https://github.com/X00224807-GianKirby/Lab9.git
+  433  gh label create EPIC --color GREEN
+  434  git remote add url origin  https://github.com/X00224807-GianKirby/Lab9.git
+  435  git remote add url origin https://github.com/X00224807-GianKirby/Lab9.git
+  436  git remote add origin https://github.com/X00224807-GianKirby/Lab9.git
+  437  gh label create EPIC --color GREEN
+  438  gh label create EPIC --color Orange
+  439  gh label create EPIC --color Yellow
+  440  gh label create EPIC --color #FF1237
+  441  gh label create EPIC --color yellow
+  442  gh label create EPIC --color #2596be
+  443  git config --global color.ui true
+  444  gh label create EPIC --color #2596be
+  445  gh label create EPIC 
+  446  gh issue create "do lab9" --label EPIC
+  447  gh issue create "do lab9" --label "EPIC"
+  448  gh issue create do lab9 --label "EPIC"
+  449  gh issue create dolab9 --label "EPIC"
+  450  gh issue create dolab9 --label EPIC
+  451  gh issue create dolab9 --label enhancement
+  452  gh issue create do lab9 --label "EPIC"
+  453  gh issue create do lab9 -l "EPIC"
+  454  gh issue create "do lab9" --label "EPIC"
+  455  gh issue create --title  "do lab9" --label "EPIC" --assignee "@me"
+  456  gh issue create --title "create valiate-datascript" --label "Enhancement" --assignee "@me" 
+  457  bash validate-data.sh "Gian Kirby Dimarucut" "0872315647"
+  458  nano validate-data.sh
+  459  bash validate-data.sh "Gian Kirby Dimarucut" "0872315647"
+  460  nano validate-data.sh
+  461  bash validate-data.sh "Gian Kirby Dimarucut" "0872315647"
+  462  nano validate-data.sh
+  463  bash validate-data.sh "Gian Kirby Dimarucut" "0872315647"
+  464  nano validate-data.sh
+  465  bash validate-data.sh "Gian Kirby Dimarucut" "0872315647"
+  466  nano validate-data.sh
+  467  bash validate-data.sh "Gian Kirby Dimarucut" "0872315647"
+  468  nano validate-data.sh
+  469  bash validate-data.sh "Gian Kirby Dimarucut" "0872315647"
+  470  nano validate-data.sh
+  471  bash validate-data.sh "Gian Kirby Dimarucut" "0872315647"
+  472  nano validate-data.sh
+  473  bash validate-data.sh "Gian Kirby Dimarucut" "0872315647"
+  474  nano validate-data.sh
+  475  bash validate-data.sh "Gian Kirby Dimarucut" "0872315647"
+  476  nano validate-data.sh
+  477  bash validate-data.sh "Gian Kirby Dimarucut" "0872315647"
+  478  nano validate-data.sh
+  479  bash validate-data.sh "Gian Kirby Dimarucut" "0872315647"
+  480  nano validate-data.sh
+  481  bash validate-data.sh "Gian Kirby Dimarucut" "0872315647"
+  482  nano validate-data.sh
+  483  bash validate-data.sh "Gian Kirby Dimarucut" "0872315647"
+  484  nano validate-data.sh
+  485  bash validate-data.sh "Gian Kirby Dimarucut" "0872315647"
+  486  nano validate-data.sh
+  487  bash validate-data.sh "Gian Kirby Dimarucut" "0872315647"
+  488  nano validate-data.sh
+  489  bash validate-data.sh "Gian Kirby Dimarucut" 
+  490  docker run --name cassandra-lab - p 9042:9042 -d cassandra:latest
+  491  docker run --name cassandra-lab -p 9042:9042 -d cassandra:latest
+  492  docker network create cassandra
+  493  mongosh --version
+  494  mongosh "mongodb+srv://cluster0.myxkd9c.mongodb.net/" --apiVersion 1 --username x00224807_db_user
+  495  curl -4 https://ifconfig.me
+  496  mongosh "mongodb+srv://cluster0.myxkd9c.mongodb.net/" --apiVersion 1 --username x00224807_db_user
+  497  curl -4 https://ifconfig.me
+  498  mongosh "mongodb+srv://cluster0.myxkd9c.mongodb.net/" --apiVersion 1 --username x00224807_db_user
+  499  curl -4 https://ifconfig.me
+  500  mongosh "mongodb+srv://cluster0.myxkd9c.mongodb.net/" --apiVersion 1 --username x00224807_db_user
+  501  al
+  502  la
+  503  cd devops
+  504  la
+  505  mkdir CA2
+  506  la
+  507  cd CA2
+  508  git innit
+  509  git init
+  510  git clone https://github.com/pearse1104/devopsCA2q1
+  511  git remote -v
+  512  git status
+  513  git branch status
+  514  git branch 
+  515  git add devopsCA2q1/
+  516  git commit -m "Initial commit"
+  517  git init
+  518  git remote add origin https://github.com/X00224807-GianKirby/CA2.git
+  519  git branch
+  520  git clone https://github.com/pearse1104/devopsCA2q1
+  521  la
+  522  cd devopsCA2q1
+  523  la
+  524  git add cicd.yml
+  525  git add index.html
+  526  git commit -m "pushing to my repo"
+  527  git push
+  528  git branch
+  529  cd ..
+  530  la
+  531  cd ..
+  532  la
+  533  cd devops
+  534  la
+  535  rm CA2
+  536  mkdir CA2version1
+  537  la
+  538  cd CA2version1
+  539  git init
+  540  git commit -m "my first commit"
+  541  git branch -M main
+  542  git remote add origin https://github.com/X00224807-GianKirby/DevOpsCA2q1.git
+  543  git push -u origin main
+  544  git push
+  545  git clone https://github.com/pearse1104/devopsCA2q1
+  546  la
+  547  cd devopsCA2q1
+  548  git remote -v
+  549  git status
+  550  la
+  551  git add cicd.yml
+  552  git add index.html
+  553  git push -u origin main
+  554  git commit -m "Cloned the repo"
+  555  git add cicd.yml
+  556  git add index.html
+  557  git push -u origin main
+  558  git push origin main
+  559  la
+  560  cd ..
+  561  la
+  562  git push origin main
+  563  cd devopsCA2q1
+  564  git push https://github.com/X00224807-GianKirby/DevOpsCA2q1
+  565  git add cicd.yml
+  566  git add index.html
+  567  git push https://github.com/X00224807-GianKirby/DevOpsCA2q1
+  568  nano index.html
+  569  nano cicd.yml
+  570  whoami > Me.txt
+  571  history > History.txt
